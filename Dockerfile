@@ -1,5 +1,5 @@
 # Use official Python slim image on Debian Bookworm (stable, LTS security support)
-FROM python:3.16-rc-alpine3.23
+FROM python:3.16-rc-alpine3.25
 
 # Set environment variables
 ENV PYTHONDONTWRITEBYTECODE=1
